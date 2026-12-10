@@ -1,6 +1,6 @@
 [package]
 name = "w6otx"
-version = "0.9.0"
+version = "0.9.1"
 # A binary for one repeater site, not a library.
 publish = false
 edition = "2024"
